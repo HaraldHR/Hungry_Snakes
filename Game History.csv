@@ -1,0 +1,244 @@
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1                                
+2                                
+3                                
+4                                
+5                                
+6              *  *  *  *        
+7              +  +  +  *        
+8              +     +  *        
+9              +     *  *        
+10                               
+
+Results:
+Loser: annika (*)
+
+Player lengths:
+1. Harald (+), Length: 6 tiles
+
+Winner(s): Harald, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1                          +     
+2        *  *  *  +  +  +  +     
+3        *     *  +     +  +     
+4        *     *  +     +  +     
+5        *     *  +  +  +  +     
+6        *              +  +     
+7        *  *  *  *     +  +     
+8                 *              
+9        *  *  *  *              
+10                               
+
+Results:
+Loser: Computron (+)
+
+Player lengths:
+1. aaaa (*), Length: 19 tiles
+
+Winner(s): aaaa, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1                                
+2                                
+3     +  +                       
+4                             *  
+5                             *  
+6                             *  
+7                             *  
+8                                
+9                                
+10                               
+
+Results:
+Loser: Meh (*)
+
+Player lengths:
+1. Computron (+), Length: 2 tile(s)
+
+Winner(s): Computron, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1                                
+2                                
+3  *                             
+4  *  *  *  *  *  *  *  *  *     
+5                          *     
+6              +  +  +     *     
+7        +  +  +     +     *     
+8        +  +  +  +  +     *     
+9        +  +  +     *  *  *     
+10                   *           
+
+Results:
+Loser: A (*)
+
+Player lengths:
+1. Computron (+), Length: 15 tile(s)
+
+Winner(s): Computron, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 13
+Board height: 7
+
+   A  B  C  D  E  F  G  H  I  J  K  L  M  
+1                                         
+2                                         
+3                       *                 
+4  +  +  +              *                 
+5        +              *        *  *     
+6        +  +           *  *  *  *        
+7                                         
+
+Results:
+Loser: lkjgfsdj (+)
+
+Player lengths:
+1. Harald (*), Length: 9 tile(s)
+
+Winner(s): Harald, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1  +                       *     
+2  +                       *  *  
+3  +        -                    
+4  +        -                    
+5           -                 x  
+6                             x  
+7                             x  
+8                             x  
+9                                
+10                               
+
+Results:
+Loser: lfgdlö (*)
+
+Player lengths:
+1. llllll (+), Length: 4 tile(s)
+2. aaaaaaa (-), Length: 3 tile(s)
+3. kjfdkjk (x), Length: 4 tile(s)
+
+Winner(s): llllll and kjfdkjk, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 7
+Board height: 7
+
+   A  B  C  D  E  F  G  
+1        *              
+2        *        +     
+3        *        +     
+4        *  *     +     
+5        *  *     +     
+6        *  *     +     
+7        +  +  +  +     
+
+Results:
+Loser: Harald (*)
+
+Player lengths:
+1. Computron (+), Length: 9 tile(s)
+
+Winner(s): Computron, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 10
+
+   A  B  C  D  E  F  G  H  I  J  
+1           *                    
+2     +  +  *  *  *              
+3     +  +  *  *  *              
+4     +  +  *  *  *              
+5  -  +  +  *  *  *              
+6  -  +  +  *  *  -  -           
+7  -  +  +  +     -  -           
+8  -  -  -  -  -  -  -           
+9                    -  -  -     
+10                               
+
+Results:
+Loser: Harald (*)
+
+Player lengths:
+1. Oscar (+), Length: 13 tile(s)
+2. Tore (-), Length: 17 tile(s)
+
+Winner(s): Tore, CONGRATULATIONS!
+
+
+
+
+--------------------------------
+Board width: 10
+Board height: 14
+
+   A  B  C  D  E  F  G  H  I  J  
+1                                
+2                                
+3                    +           
+4                    +           
+5                                
+6                                
+7                                
+8           *                    
+9           *                    
+10          *                    
+11          *                    
+12                               
+13                               
+14                               
+
+Results:
+Loser: Harald (*)
+
+Player lengths:
+1. Computron (+), Length: 2 tile(s)
+
+Winner(s): Computron, CONGRATULATIONS!
+
+
+
